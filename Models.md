@@ -8,7 +8,7 @@ All features.  Untuned defaults for Gamma & Cost
 | 2-way (stance vs.none) | 0.5   | 1    | 0.08587009 |
 | 2-way (weak vs. strong)| 0.5   | 1    | ?          | 
 
-# Model 2.  
+# Model 2a  
 
 All features.  Fixed Gamma (2^(-10)).  Tuned cost.  
 
