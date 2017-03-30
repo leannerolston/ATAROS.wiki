@@ -26,5 +26,4 @@ Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost
 |----------------------- | ----- | ---- | ---------- |
 | 3-way                  | 0.5   | 2    | 0.441842   | 
 | 2-way (stance vs.none) | 0.5   | 0.5  | 0.2199865  | *REDO - on boundary. 
-| 2-way (weak vs. strong)| 0.5   |      |            |
-
+| 2-way (weak vs. strong)| 0.5   | 2    | 0.2991394  |
