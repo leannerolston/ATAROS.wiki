@@ -1,0 +1,20 @@
+# Data Preparation 
+
+## Changed stance column to factor:
+fine_annotated_binary_features$stance <- as.factor(fine_annotated_binary_features$stance)
+
+# Collapsed stance 3 into stance 2:
+0    1    2
+3718 6311 3340
+
+## Data Breakdowns:
+### Stance vs none:
+binary_stance_vs_none <- fine_annotated_binary_features
+binary_stance_vs_none[binary_stance_vs_none$stance == "2", ] <- 1
+binary_stance_vs_none$stance <- factor(binary_stance_vs_none$stance)
+
+### Strong vs Weak
+binary_strong_vs_weak <- fine_annotated_binary_features[fine_annotated_binary_features$stance != 0,]
+
+
+
