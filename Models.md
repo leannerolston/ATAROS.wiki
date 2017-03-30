@@ -1,0 +1,30 @@
+# Model 1 
+
+All features.  Untuned defaults for Gamma & Cost 
+
+| Model                  | Gamma | Cost | Error      | 
+| ---------------------- | ----- | ---- | ---------  |
+| 3-way                  | 0.5   | 1    | 0.3303908  |
+| 2-way (stance vs.none) | 0.5   | 1    | 0.08587009 |
+| 2-way (weak vs. strong)| 0.5   | 1    | ?          | 
+
+# Model 2.  
+
+All features.  Fixed Gamma (2^(-10)).  Tuned cost.  
+
+| Model                  | Gamma        | Cost | Error      |
+|----------------------- | -----        | ---- | ---------- |
+| 3-way                  | 0.0009765625 | 128  | 0.2413795  | 
+| 2-way (stance vs.none) | 0.0009765625 | 8192 | 0.05580093 |
+| 2-way (weak vs. strong)| 0.0009765625 | 1024 | 0.2629774  |
+
+# Model 3 
+
+Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost  
+
+| Model                  | Gamma | Cost | Error      |
+|----------------------- | ----- | ---- | ---------- |
+| 3-way                  | 0.5   | 2    | 0.441842   | 
+| 2-way (stance vs.none) | 0.5   | 0.5  | 0.2199865  | *REDO - on boundary. 
+| 2-way (weak vs. strong)| 0.5   |      |            |
+
