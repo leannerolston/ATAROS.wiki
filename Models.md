@@ -22,9 +22,9 @@ All features.  Fixed Gamma (2^(-10)).  Tuned cost.
 
 All features.  Fixed Gamma (2^(-1)).  Tuned cost.  
 
-| Model                  | Gamma | Cost | Error      |
-|----------------------- | ----- | ---- | ---------- |
-| 3-way                  | 0.5   | 2    | 0.3246318  | 
+| Model                  | Gamma | Cost | Error      | CSV Model | Gamma | Cost | Error     | 
+|----------------------- | ----- | ---- | ---------- | --------- |------ | -----|-------    |
+| 3-way                  | 0.5   | 2    | 0.3246318  |           | 0.5   | 0.25 | 0.5543135 | 
 | 2-way (stance vs.none) | 0.5   | 2    | 0.08407491 |
 | 2-way (weak vs. strong)| 0.5   | 2    | 0.3324013  |
 
