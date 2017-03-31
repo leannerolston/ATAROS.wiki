@@ -26,7 +26,7 @@ All features.  Fixed Gamma (2^(-1)).  Tuned cost.
 |----------------------- | ----- | ---- | ---------- |
 | 3-way                  | 0.5   | 2    | 0.3246318  | 
 | 2-way (stance vs.none) | 0.5   | 2    | 0.08407491 |
-| 2-way (weak vs. strong)| 0.5   |      |            |
+| 2-way (weak vs. strong)| 0.5   | 2    | 0.3324013  |
 
 # Model 3 
 
