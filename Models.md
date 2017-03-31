@@ -18,6 +18,16 @@ All features.  Fixed Gamma (2^(-10)).  Tuned cost.
 | 2-way (stance vs.none) | 0.0009765625 | 8192 | 0.05580093 |
 | 2-way (weak vs. strong)| 0.0009765625 | 1024 | 0.2629774  |
 
+# Model 2b  
+
+All features.  Fixed Gamma (2^(-1)).  Tuned cost.  
+
+| Model                  | Gamma | Cost | Error      |
+|----------------------- | ----- | ---- | ---------- |
+| 3-way                  | 0.5   | 2    | 0.3246318  | 
+| 2-way (stance vs.none) | 0.5   |      |            |
+| 2-way (weak vs. strong)| 0.5   |      |            |
+
 # Model 3 
 
 Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost  
