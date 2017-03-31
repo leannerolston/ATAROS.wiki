@@ -11,6 +11,6 @@
 4. Save the model trained on the Support Vectors
 - write.svm(binary_tune_2_SV_tune_SupportVectors$best.model, svm.file="/Users/rolston/Desktop/ATAROS/models/binary_tune_2_SV.model")
 
-5. Run cvvm_calc.py on the models to get the weighted feature list. 
+5. Run csvm_calc.py on the models to get the weighted feature list. 
 
 
