@@ -4,8 +4,10 @@
 - fine_annotated_binary_features$stance <- as.factor(fine_annotated_binary_features$stance)
 
 2. Collapsed stance 3 into stance 2:
-0    1    2
-3718 6311 3340
+
+| 0    |    1  |    2 | 
+| --   | ----  | ---- |
+| 3718 | 6311  | 3340 |
 
 3.  Data Breakdowns:
 -  Stance vs none:
