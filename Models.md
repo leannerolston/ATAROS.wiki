@@ -1,5 +1,5 @@
 # Model 3 
-Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost  
+Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost.  Support Vectors taken from original data set.
 
 | Model                  | Gamma | Cost | Error      | CSV Model | Gamma | Cost | Error     | 
 |----------------------- | ----- | ---- | ---------- | --------- | ----- | ---- | -----     |
