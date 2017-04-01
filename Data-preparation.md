@@ -1,8 +1,7 @@
 # Data Preparation 
 
 1.  Changed stance column to factor:
-
-fine_annotated_binary_features$stance <- as.factor(fine_annotated_binary_features$stance)
+- fine_annotated_binary_features$stance <- as.factor(fine_annotated_binary_features$stance)
 
 2. Collapsed stance 3 into stance 2:
 0    1    2
