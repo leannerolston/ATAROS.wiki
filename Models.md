@@ -8,3 +8,5 @@ Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost.  Support Vectors t
 | 2-way (weak vs. strong)| 0.5   | 2    | 0.2991394  |           | 0.5   | 0.5     | 0.4355783 | 
 
 [[3-way_rankings]]
+
+[[2-way_rankings]]
