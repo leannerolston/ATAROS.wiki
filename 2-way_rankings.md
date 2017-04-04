@@ -26,7 +26,7 @@
 | nonflu         |-61.00341925250558 |
 | 3rdPPron       |-88.08948835199217 |
 
-#Strong vs. Weak 
+# Strong vs. Weak 
 
 | Feature        | Score             |
 | -------        | -----             |  
