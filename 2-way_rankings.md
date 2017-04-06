@@ -1,5 +1,8 @@
 # Stance vs. None 
 label 2 1 
+
+Input labels were 0 and 1.  1 came first.  If it added 1 to each for indexing, then 2 == 1, and 1 == 0.  
+
 rank > 0 == 1, rank < 0 == 2.
 
 | Feature        | Score             |
@@ -30,6 +33,12 @@ rank > 0 == 1, rank < 0 == 2.
 | 3rdPPron       |-88.08948835199217 |
 
 # Strong vs. Weak 
+
+label 1 2
+
+This matches the input labels, so do I assume:
+
+f(x) > 0 == 1, and f(x) < 0 == 2? 
 
 | Feature        | Score              |
 | -------        | -----              |  
