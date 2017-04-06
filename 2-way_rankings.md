@@ -1,4 +1,7 @@
 # Stance vs. None 
+label 2 1 
+rank > 0 == 1, rank < 0 == 2.
+
 | Feature        | Score             |
 | -------        | -----             |  
 | discrep        |222.96870164507507 |
