@@ -14,7 +14,7 @@
 
       two_way_stance_vs_none_SV_model <- svm(stance ~ ., data = two_way_stance_vs_none_model_SV[, c(3, 16:39)], kernel = "radial", gamma = 0.5, cost = 0.5)
 
-#two-way-strong-vs-weak 
+# two-way-strong-vs-weak 
 
       two_way_strong_vs_weak_model <- svm(stance ~. , data=binary_strong_vs_weak[, c(3, 16:39)], kernel = "radial", gamma = 0.5, cost = 2)
 
