@@ -1,4 +1,5 @@
 1. Use the 'tune' function to find the optimal values for cost and gamma:
+     
      MODEL_tune <- tune(svm, stance ~., data=RAW_DATA[, c(3, 16:39)], ranges = list(gamma = 2^(-2:10), cost = 2^(-2:10))
 
 2. Use these values to train a model:
