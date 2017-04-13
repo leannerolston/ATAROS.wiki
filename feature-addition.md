@@ -1,12 +1,13 @@
-# Stance vs. None 
-
 Starting at the feature ranked least important, and adding feature in ascending order of importance. 
 
+# Stance vs. None 
+
+- Stance Breakdown: 
 | Stance |   0  |   1  | 
 | ---    | ---  |---   |
 | Count  | 3718 | 9651 |
 
-NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.  Since 
+NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.  
 
 | Error     | Cumulative Feats    | Error of Feat Alone |   
 | -------   | ----------          | ---------           |  
@@ -37,12 +38,12 @@ NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.  Since
 
 # Strong vs Weak 
 
+- Stance breakdown
 | Stance | 1    | 2    |
 | -----  | ---- | ---- | 
 | Count  | 6311 | 3340 | 
 
 NB.  6311 + 3340 = 9651.  3340/9651 = 0.3460781  
-
 
 | Error       | Cumulative Feats     | Error of Feat Alone | 
 | ---         | -------              | -----               |
