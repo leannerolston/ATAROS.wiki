@@ -3,6 +3,7 @@ Starting at the feature ranked least important, and adding feature in ascending 
 # Stance vs. None 
 
 - Stance Breakdown: 
+
 | Stance |   0  |   1  | 
 | ---    | ---  |---   |
 | Count  | 3718 | 9651 |
@@ -39,6 +40,7 @@ NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.
 # Strong vs Weak 
 
 - Stance breakdown
+
 | Stance | 1    | 2    |
 | -----  | ---- | ---- | 
 | Count  | 6311 | 3340 | 
