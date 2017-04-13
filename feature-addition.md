@@ -2,9 +2,9 @@
 
 Starting at the feature ranked least important, and adding feature in ascending order of importance. 
 
-|   0  |   1  | 
-| ---  |---   |
-| 3718 | 9651 |
+| Stance |   0  |   1  | 
+| ---    | ---  |---   |
+| Count  | 3718 | 9651 |
 
 NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.  Since 
 
@@ -36,6 +36,13 @@ NB: 3718 + 9651 = 13369.  3718/13669 = 0.2720023.  Since
 | 0.2270179 | + "discrep"         | 0.2781075           | 1822     | 
 
 # Strong vs Weak 
+
+| Stance | 1    | 2    |
+| -----  | ---- | ---- | 
+| Count  | 6311 | 3340 | 
+
+NB.  6311 + 3340 = 9651.  3340/9651 = 0.3460781  
+
 
 | Error       | Cumulative Feats     | Error of Feat Alone | 
 | ---         | -------              | -----               |
