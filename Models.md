@@ -12,6 +12,8 @@ Fine annotations removed.  Fixed Gamma (2^(-1)).  Tuned cost.  Support Vectors t
 
 [[feature-addition]]
 
+[[pairwise-comparison]] 
+
 # Unigram Baseline 
 
 | Model            | Gamma | Cost | Error    |
