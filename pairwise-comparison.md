@@ -5,7 +5,11 @@
 | 0.2404823 | "nonflu", "function_word" | 
 | 0.2486361 | "nonflu"  "pronoun"       | 
 
-2% jump in error.. 
+2% jump in error after this.  
+
+Oddly, position in ranked order:
+
+nonflu - 9th, pronoun - 14th, function_word - 18th 
 
 # Strong vs Weak 
 
@@ -31,4 +35,8 @@
 | 0.314891  | "differ"  "certain"        | 
 | 0.3148913 | "differ" "conj"            | 
 
-Next highest is 0.3163403.  Arbitrarily cut off.   
+Next highest is 0.3163403.  Arbitrarily cut off.  
+
+Ranked order:
+
+differ - 3rd, ipron - 7th, conj - 8th  
