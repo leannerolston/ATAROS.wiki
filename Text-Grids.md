@@ -15,6 +15,8 @@
 
 - This prints to stdout, and will also need to be cleaned.  
 
+- TODO: Probably needs to be redone to remove * and the like. 
+
 # Cleaning 
 
 Cleaning removes voice quality annotation ( { ... } ), repetition markers ( (2x) ), stars (*), spurts that are not marked for stance or do not have any text, and normalizes stance (remove polarity, etc).
@@ -26,4 +28,3 @@ Cleaning removes voice quality annotation ( { ... } ), repetition markers ( (2x)
 - Prints to stdout     
 
  
-
