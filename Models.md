@@ -7,3 +7,7 @@
 
 # Unigram 
 
+| Model           | Gamma  | Cost | Error       |
+| ------          | -----  | ---- | --------    |
+| stance vs. none | 0.0013 | 1    | 0.1643592   |
+| weak vs. strong | 0.0013 | 1    | 0.2585847   |
