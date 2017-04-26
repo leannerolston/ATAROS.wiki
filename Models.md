@@ -7,10 +7,10 @@
 
 # Unigram 
 
-| Model           | Gamma  | Cost | Lowest Error (tuning) | Average Accuracy (10 fold cross validation) | 
-| ------          | -----  | ---- | --------              | ------------                                |
-| stance vs. none | 0.0013 | 1    | 0.1643592             |                                 |
-| weak vs. strong | 0.0013 | 1    | 0.2585847             | 0.7409858                                   | 
+| Model           | Gamma  | Cost | Avg Accuracy*| Raw SV Rankings                  | Scaled SV rankings                 |  
+| ------          | -----  | ---- | ------------ |------------                      | ----------                         |
+| stance vs. none | 0.0013 | 1    |              | [rankings](uni_svn_rankings_raw) |[rankings](uni_svn_rankings_scaled) | 
+| weak vs. strong | 0.0013 | 1    | 0.7409858    | [rankings](cat_wvs_rankings_raw) |[rankings](cat_wvs_rankings_scaled) |
 
 
 * 10-fold cross validation, 80/20 split on speakers. 
