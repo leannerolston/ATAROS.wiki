@@ -1,8 +1,8 @@
 # Categorical 
 
-| Model           | Gamma  | Cost | Average Accuracy* |
-|-----------------| -----  | ---- | --------          |
-| stance vs.none  | 0.04   | 1    | 0.7829985         |
+| Model           | Gamma  | Cost | Average Accuracy* | Raw SV rankings                         | Scaled SV rankings | 
+|-----------------| -----  | ---- | --------          | -------                                 | ----------         |
+| stance vs.none  | 0.04   | 1    | 0.7829985         | [cat_stance_none_rankings_raw](rankings)|[cat_stance_none_rankings_scaled](rankings) |   
 | weak vs. strong | 0.04   | 1    | 0.7355104         |
 
 # Unigram 
