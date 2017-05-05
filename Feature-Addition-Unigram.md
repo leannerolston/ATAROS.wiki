@@ -1,3 +1,5 @@
+TODO: Threshold based on count of ~200 (check with Ister for her reasoning) 
+
 ## Stance vs None, Ordered by Support Vectors pulled out of original data 
 
 # Most to Least Important
