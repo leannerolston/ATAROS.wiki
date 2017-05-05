@@ -4,9 +4,9 @@ NB: WvS has some ties.
 
 ## Categorical Stance vs None: 
 
-| Feature               | Accuracy            |
-| ------------------    | ------------------  | 
-| "function_word"       | "0.710250201775625" | 
+| Feature               | Accuracy            | Delta         | 
+| ------------------    | ------------------  | ------------  | 
+| "function_word"       | "0.710250201775625" |               | 
 | + "certain"           | "0.714958299704062" | 
 | + "tentat"            | "0.716707021791768" | 
 | + "exclamationmark"   | "0.717648641377455" | 
@@ -36,9 +36,9 @@ NB: WvS has some ties.
 
 ## "Categorical Weak vs Strong"
 
-| Feature               | Accuracy            |
-| -----------------     | ------------------  | 
-| "differ"              | "0.656143020159757" | 
+| Feature               | Accuracy            | Delta      |
+| -----------------     | ------------------  | --------   |
+| "differ"              | "0.656143020159757" |            | 
 | + "exclamationmark"   | "0.660327120578167" | 
 | + "thirdPPron"        | "0.662989729935337" | 
 | + "auxverb"           | "0.665842525675162" | 
