@@ -1,4 +1,4 @@
-Greedy algorithm finding feature that yields top accuracy.
+Greedy algorithm that chooses path through feature set by finding the remaining feature that yields top accuracy.
 
 NB: WvS has some ties. 
 
