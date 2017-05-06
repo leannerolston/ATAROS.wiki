@@ -1,6 +1,6 @@
 Greedy algorithm that chooses path through feature set by finding the remaining feature that yields top accuracy.
 
-NB: WvS has some ties. 
+NB: WvS has some ties in Categorical.   SvN has some in unigram  
 
 ## Categorical Stance vs None: 
 
@@ -63,3 +63,24 @@ NB: WvS has some ties.
 | + "conj"              | "0.660327120578167" | 
 | + "tentat"            | "0.655762647394447" | 
 | + "indefArt"          | "0.640737923164701" |
+
+
+# "Unigram Stance vs None"
+
+| Feature          | Accuracy            | Delta    | 
+| -----------      | ----------          | -------  |
+| "hm"             | "0.711326338444982" |          | 
+| + "um"           | "0.714285714285714" |          | 
+| + "X..2"         | "0.729755178907721" |          | 
+| + "huh"          | "0.732311003497444" |          | 
+| + "mm"           | "0.734597793919828" |          | 
+| + "to"           | "0.736346516007533" |          | 
+| + "uh"           | "0.738498789346247" |          | 
+| + "mm.hmm"       | "0.739843960182943" |          | 
+| + "important"    | "0.740651062684961" |          | 
+| + "kay"          | "0.741592682270648" |          | 
+| + "they"         | "0.742399784772666" |          | 
+| + "but"          | "0.743072370191014" |          | 
+| + "not"          | "0.743744955609362" |          | 
+| + "hmm"          | "0.744283023944041" | 
+| + "yes"          | "0.744821092278719" | 
