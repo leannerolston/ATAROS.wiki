@@ -1,5 +1,7 @@
 Greedy algorithm that chooses path through feature set by finding the remaining feature that yields top accuracy.
 
+Using 3I as train and 6B as test.
+
 NB: WvS has some ties in Categorical.   SvN has some in unigram  
 
 ## Categorical Stance vs None: 
