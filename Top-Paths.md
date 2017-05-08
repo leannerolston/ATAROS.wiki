@@ -73,8 +73,9 @@ NB: WvS has some ties in Categorical.   SvN has some in unigram
 
 # Unigram Stance vs None
 
-| <--------------- **3I as train and 6B as Test** -------------------->| **6B as Test and 3I as train** ------------> |
-| ----------------                                            | ------------------                                    | 
+| < ----- **3I as train and 6B as Test** -------->| **6B as Test and 3I as train**  |
+| ----------------                                | ------------------              | 
+ 
 
 | Feature        | Accuracy          | Feature            | Accuracy          | 
 | -----------    | ----------        | -----------        | -------------     | 
