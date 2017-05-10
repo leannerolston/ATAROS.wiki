@@ -23,11 +23,11 @@ Using the ordering derived from Combinatorial Support Vectors to Add/remove feat
 | + differ          | 0.7396105   | + ipron             | 0.7087601   | 
 | + function_word   | 0.7405287   | + thirdPPron        | 0.7079392   | 
 | + ipron           | 0.7374185   | + prep              | 0.6948251   | 
-| + prep            | 0.7517176   | + secondPPron       | 0.7043198   | 
+| + prep            | *0.7517176* | + secondPPron       | 0.7043198   | 
 | + indefArt        | 0.7509411   | + tentat            | 0.7013681   | 
 | + plurPPron       | 0.7477278   | + plurPPron         | 0.7077026   | 
 | + pronoun         | 0.7449133   | + indefArt          | 0.7229683   | 
-| + questionmark    | 0.7258142   | + defArt            | 0.7298966   | 
+| + questionmark    | 0.7258142   | + defArt            | *0.7298966*  | 
 | + tentat          | 0.7469705   | + certain           | 0.6989624   | 
 | + certain         | 0.7253824   | + differ            | 0.6944111   | 
 | + conj            | 0.7337526   | + pronoun           | 0.7169864   | 
