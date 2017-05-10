@@ -2,9 +2,9 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 
 # Categorical Stance vs None 3I 
 
-| Feature          | Accuracy          | 
-| -------------    | ----------        |  
-| conj             | 0.756945546912208 | 
+| Feature          | Accuracy          |    |
+| -------------    | ----------        | -- | 
+| conj             | 0.756945546912208 | MAX 
 | + discrep        | 0.753215312452716
 | + filler         | 0.734304595974767
 | + swear          | 0.736885471024444
@@ -32,10 +32,10 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 
 # Categorical Stance vs None 6B 
 
-| Feature          | Accuracy          | 
-| -------------    | ----------        |  
-| indefArt         | 0.755633596722271
-| + defArt         | 0.769872572815534
+| Feature          | Accuracy          |     |
+| -------------    | ----------        | --- |
+| indefArt         | 0.755633596722271 | 
+| + defArt         | 0.769872572815534 | MAX 
 | + nonflu         | 0.751903269144648
 | + exclamationmark| 0.750921942224954
 | + filler         | 0.736368994989685
@@ -63,11 +63,11 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 
 # Categorical Weak vs Strong 3I
 
-| Feature          | Accuracy          | 
-| -------------    | ----------        |  
-| questionmark     | 0.790380932113216
-| + indefArt       | 0.783222591362126
-| + swear          | 0.791504206854094
+| Feature          | Accuracy          |  | 
+| -------------    | ----------        |- | 
+| questionmark     | 0.790380932113216 |
+| + indefArt       | 0.783222591362126 |
+| + swear          | 0.791504206854094 | MAX 
 | + thirdPPron     | 0.777022853613342
 | + nonflu         | 0.782121767460802
 | + filler         | 0.775744167337088
@@ -94,12 +94,12 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 
 # Categorical Weak vs Strong 6B 
 
-| Feature          | Accuracy          | 
-| -------------    | ----------        |  
-| + nonflu         | 0.815175097276265
-| + function_word  | 0.816055974958571
-| + swear          | 0.808900999091735
-| + filler         | 0.816151202749141
+| Feature          | Accuracy          |  |
+| -------------    | ----------        |--   | 
+| + nonflu         | 0.815175097276265 | 
+| + function_word  | 0.816055974958571 | 
+| + swear          | 0.808900999091735 |
+| + filler         | 0.816151202749141 | MAX 
 | + thirdPPron     | 0.807846889952153
 | + ppron          | 0.795423956931359
 | + certain        | 0.772783251231527
