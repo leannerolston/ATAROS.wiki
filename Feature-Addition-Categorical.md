@@ -2,8 +2,8 @@
 
 Using the ordering derived from Combinatorial Support Vectors to Add/remove features.
 
-# Categorical Stance vs None 3I as Train  | 
-  | 
+# Categorical Stance vs None 3I as Train 
+ 
 | Feature Category| Accuracy   | 
 | -------------   | --------   | 
 | thirdPPron      | 0.7428274  | 
@@ -33,7 +33,7 @@ Using the ordering derived from Combinatorial Support Vectors to Add/remove feat
 | defArt          | 0.7380633  | 
 
 
-# Categorical Stance vs None 6B as Train  | 
+# Categorical Stance vs None 6B as Train 
 
 
 | Feature Category| Accuracy   | 
@@ -65,7 +65,8 @@ Using the ordering derived from Combinatorial Support Vectors to Add/remove feat
 | filler          | 0.7076841  | 
 
 
-# Categorical Weak vs Strong 3I as Train  | 
+# Categorical Weak vs Strong 3I as Train  
+
 | Feature Category| Accuracy   | 
 | -------------   | --------   | 
 | swear           | 0.7346636  | 
@@ -95,7 +96,7 @@ Using the ordering derived from Combinatorial Support Vectors to Add/remove feat
 | discrep         | 0.757611  | 
 
 
-# Categorical Weak vs Strong 6B as Train  | 
+# Categorical Weak vs Strong 6B as Train  
 
 | Feature Category| Accuracy   | 
 | -------------   | --------   | 
