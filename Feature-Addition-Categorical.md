@@ -2,130 +2,232 @@
 
 Using the ordering derived from Combinatorial Support Vectors to Add/remove features.
 
-## Categorical Stance vs None 
-
-#### Forward - Highest to Lowest Ranked Feature 
-
-| Feature           | Accuracy 3I | Feature             | Accuracy 6B | 
-| -----------       | ----------- | -----------         | ----------- | 
-| thirdPPron        | 0.7428274   | function_word       | 0.6979321   | 
-| + discrep         | 0.7494901   | + nonflu            | 0.7090287   | 
-| + period          | 0.7496411   | + questionmark      | 0.7013393   | 
-| + singPPron       | 0.743168    | + period            | 0.7051546   | 
-| + auxverb         | 0.7404553   | + comma             | 0.7171758   | 
-| + swear           | 0.7354282   | + conj              | 0.7108009   | 
-| + filler          | 0.7436286   | + firstPPron        | 0.692411    | 
-| + comma           | 0.7478016   | + discrep           | 0.6938093   | 
-| + nonflu          | 0.7412313   | + swear             | 0.7071554   | 
-| + ppron           | 0.7351642   | + singPPron         | 0.6953115   | 
-| + secondPPron     | 0.7455206   | + auxverb           | 0.6895156   | 
-| + firstPPron      | 0.7305877   | + exclamationmark   | 0.6997023   | 
-| + differ          | 0.7396105   | + ipron             | 0.7087601   | 
-| + function_word   | 0.7405287   | + thirdPPron        | 0.7079392   | 
-| + ipron           | 0.7374185   | + prep              | 0.6948251   | 
-| + prep            | *0.7517176  | + secondPPron       | 0.7043198   | 
-| + indefArt        | 0.7509411   | + tentat            | 0.7013681   | 
-| + plurPPron       | 0.7477278   | + plurPPron         | 0.7077026   | 
-| + pronoun         | 0.7449133   | + indefArt          | 0.7229683   | 
-| + questionmark    | 0.7258142   | + defArt            | *0.7298966  | 
-| + tentat          | 0.7469705   | + certain           | 0.6989624   | 
-| + certain         | 0.7253824   | + differ            | 0.6944111   | 
-| + conj            | 0.7337526   | + pronoun           | 0.7169864   | 
-| + exclamationmark | 0.7279749   | + ppron             | 0.7173001   | 
-| + defArt          | 0.7380633   | + filler            | 0.7161282   | 
+# Categorical Stance vs None 3I as Train  | 
+  | 
+| Feature Category| Accuracy   | 
+| -------------   | --------   | 
+| thirdPPron      | 0.7428274  | 
+| discrep         | 0.7494901  | 
+| period          | 0.7496411  | 
+| singPPron       | 0.743168   | 
+| auxverb         | 0.7404553  | 
+| swear           | 0.7354282  | 
+| filler          | 0.7436286  | 
+| comma           | 0.7478016  | 
+| nonflu          | 0.7412313  | 
+| ppron           | 0.7351642  | 
+| secondPPron     | 0.7455206  | 
+| firstPPron      | 0.7305877  | 
+| differ          | 0.7396105  | 
+| function_word   | 0.7405287  | 
+| ipron           | 0.7374185  | 
+| prep            | 0.7517176  | 
+| indefArt        | 0.7509411  | 
+| plurPPron       | 0.7477278  | 
+| pronoun         | 0.7449133  | 
+| questionmark    | 0.7258142  | 
+| tentat          | 0.7469705  | 
+| certain         | 0.7253824  | 
+| conj            | 0.7337526  | 
+| exclamationmark | 0.7279749  | 
+| defArt          | 0.7380633  | 
 
 
-#### Backward - Lowest to Highest Ranked Feature 
-
-| Feature             | Accuracy 3I | Feature             | Accuracy 6B | 
-| -----------         | ----------- | -----------         | ----------- | 
-| defArt              | 0.7508743   | filler              | 0.7289756   | 
-| + exclamationmark   | 0.7537744   | + ppron             | 0.7164057   | 
-| + conj              | 0.7454115   | + pronoun           | 0.7204395   | 
-| + certain           | 0.7528772   | + differ            | 0.7182744   | 
-| + tentat            | 0.7525355   | + certain           | 0.695754    | 
-| + questionmark      | 0.7513607   | + defArt            | 0.7173057   | 
-| + pronoun           | 0.7361111   | + indefArt          | 0.709498    | 
-| + plurPPron         | 0.7508453   | + plurPPron         | 0.712423    | 
-| + indefArt          | 0.7481786   | + tentat            | 0.7311814   | 
-| + prep              | 0.7352292   | + secondPPron       | 0.7043539   | 
-| + ipron             | 0.7453393   | + prep              | 0.7235994   | 
-| + function_word     | 0.7540963   | + thirdPPron        | 0.7164074   | 
-| + differ            | 0.7541436   | + ipron             | 0.716571    | 
-| + firstPPron        | 0.7556048   | + exclamationmark   | 0.7133952   | 
-| + secondPPron       | 0.7269511   | + auxverb           | 0.7152521   | 
-| + ppron             | 0.7304444   | + singPPron         | 0.7229602   | 
-| + nonflu            | 0.7306244   | + swear             | 0.7035169   | 
-| + comma             | 0.7451666   | + discrep           | 0.6989219   | 
-| + filler            | 0.7554653   | + firstPPron        | 0.6968372   | 
-| + swear             | 0.7476119   | + conj              | 0.6971255   | 
-| + auxverb           | 0.7329579   | + comma             | 0.6916699   | 
-| + singPPron         | 0.7523052   | + period            | 0.7050426   | 
-| + period            | 0.7463432   | + questionmark      | 0.7129683   | 
-| + discrep           | 0.7498811   | + nonflu            | 0.7096689   | 
-| + thirdPPron        | 0.7452205   | + function_word     | 0.6954138   | 
+# Categorical Stance vs None 6B as Train  | 
 
 
-## Categorical Weak vs Strong 
-
-#### Forward - Highest to Lowest Ranked Feature 
-
-| Feature             | Accuracy 3I | Feature             | Accuracy 6B | 
-| -----------         | ----------- | -----------         | ----------- | 
-| swear               | 0.6294107   | swear               | 0.6565849   | 
-| + auxverb           | 0.6402427   | + auxverb           | 0.6485816   | 
-| + differ            | 0.6307526   | + differ            | 0.6609055   | 
-| + function_word     | 0.6193662   | + function_word     | 0.6367241   | 
-| + certain           | 0.6299308   | + certain           | 0.6516458   | 
-| + indefArt          | 0.6275121   | + indefArt          | 0.6254174   | 
-| + discrep           | 0.6321662   | + discrep           | 0.6527802   | 
-| + questionmark      | 0.6408124   | + questionmark      | 0.6559701   | 
-| + defArt            | 0.6262313   | + defArt            | 0.646265    | 
-| + ipron             | 0.6340186   | + ipron             | 0.659757    | 
-| + prep              | 0.6469819   | + prep              | 0.6506584   | 
-| + filler            | 0.6389429   | + filler            | 0.6422372   | 
-| + thirdPPron        | 0.656444    | + thirdPPron        | 0.6352722   | 
-| + period            | 0.6548739   | + period            | 0.652095    | 
-| + conj              | 0.6402783   | + conj              | 0.6398978   | 
-| + secondPPron       | 0.6544857   | + secondPPron       | 0.6487674   | 
-| + plurPPron         | *0.6894608  | + plurPPron         | 0.6262488   | 
-| + nonflu            | 0.6364577   | + nonflu            | 0.6555829   | 
-| + exclamationmark   | 0.6443299   | + exclamationmark   | 0.649296    | 
-| + comma             | 0.6519078   | + comma             | 0.6210588   | 
-| + pronoun           | 0.642765    | + pronoun           | 0.6313821   | 
-| + ppron             | 0.6277525   | + ppron             | 0.6281233   | 
-| + firstPPron        | 0.6413618   | + firstPPron        | 0.6386364   | 
-| + tentat            | 0.6588862   | + tentat            | 0.6559669   | 
-| + singPPron         | 0.6677716   | + singPPron         | *0.6610526   | 
+| Feature Category| Accuracy   | 
+| -------------   | --------   | 
+| function_word   | 0.6982558  | 
+| nonflu          | 0.6841347  | 
+| questionmark    | 0.6963377  | 
+| period          | 0.6989104  | 
+| comma           | 0.6897562  | 
+| conj            | 0.7023905  | 
+| firstPPron      | 0.7059561  | 
+| discrep         | 0.6950202  | 
+| swear           | 0.7221361  | 
+| singPPron       | 0.7076765  | 
+| auxverb         | 0.6868083  | 
+| exclamationmark | 0.7012329  | 
+| ipron           | 0.7157907  | 
+| thirdPPron      | 0.7048947  | 
+| prep            | 0.7093364  | 
+| secondPPron     | 0.6952346  | 
+| tentat          | 0.7247548  | 
+| plurPPron       | 0.6949928  | 
+| indefArt        | 0.7165961  | 
+| defArt          | 0.7128431  | 
+| certain         | 0.7023078  | 
+| differ          | 0.7140202  | 
+| pronoun         | 0.7126871  | 
+| ppron           | 0.7219888  | 
+| filler          | 0.7076841  | 
 
 
+# Categorical Weak vs Strong 3I as Train  | 
+| Feature Category| Accuracy   | 
+| -------------   | --------   | 
+| swear           | 0.7346636  | 
+| exclamationmark | 0.7374392  | 
+| ipron           | 0.7338787  | 
+| singPPron       | 0.7367288  | 
+| filler          | 0.7288355  | 
+| defArt          | 0.7379751  | 
+| firstPPron      | 0.7380321  | 
+| questionmark    | 0.7347078  | 
+| comma           | 0.749504  | 
+| prep            | 0.7226696  | 
+| function_word   | 0.7325392  | 
+| period          | 0.7294552  | 
+| pronoun         | 0.723791  | 
+| tentat          | 0.735657  | 
+| conj            | 0.741303  | 
+| certain         | 0.7433058  | 
+| auxverb         | 0.7457258  | 
+| plurPPron       | 0.7477269  | 
+| differ          | 0.7392802  | 
+| secondPPron     | 0.7417885  | 
+| thirdPPron      | 0.7497517  | 
+| indefArt        | 0.7492744  | 
+| nonflu          | 0.74896  | 
+| ppron           | 0.750627  | 
+| discrep         | 0.757611  | 
 
-#### Backward - Lowest to Highest Ranked Feature 
 
-| Feature             |  Accuracy 3I | Feature            | Accuracy 6B | 
-| -----------         | ----------- | -----------         | ----------- | 
-| singPPron           | 0.6750275   | singPPron           | 0.6613147   | 
-| + tentat            | 0.6417828   | + tentat            | 0.6668037   | 
-| + firstPPron        | 0.6814474   | + firstPPron        | 0.6429896   | 
-| + ppron             | 0.6200491   | + ppron             | 0.644329    | 
-| + pronoun           | 0.6622529   | + pronoun           | 0.649937    | 
-| + comma             | 0.6453477   | + comma             | 0.6472432   | 
-| + exclamationmark   | 0.6427435   | + exclamationmark   | 0.640665    | 
-| + nonflu            | 0.6365057   | + nonflu            | 0.6323005   | 
-| + plurPPron         | 0.6376567   | + plurPPron         | 0.6561594   | 
-| + secondPPron       | 0.635058    | + secondPPron       | 0.6726365   | 
-| + conj              | 0.6611344   | + conj              | 0.6555719   | 
-| + period            | 0.6448257   | + period            | 0.6259361   | 
-| + thirdPPron        | 0.658073    | + thirdPPron        | 0.6699757   | 
-| + filler            | 0.6735905   | + filler            | 0.6635684   | 
-| + prep              | 0.6611134   | + prep              | 0.6265881   | 
-| + ipron             | 0.6655462   | + ipron             | 0.6336756   | 
-| + defArt            | 0.6531906   | + defArt            | 0.6378542   | 
-| + questionmark      | 0.663003    | + questionmark      | 0.6352671   | 
-| + discrep           | 0.65122     | + discrep           | 0.6448013   | 
-| + indefArt          | 0.6470067   | + indefArt          | 0.6456356   | 
-| + certain           | 0.6399181   | + certain           | 0.6283866   | 
-| + function_word     | 0.6510513   | + function_word     | 0.6847121   | 
-| + differ            | 0.6270826   | + differ            | 0.6415179   | 
-| + auxverb           | 0.6469574   | + auxverb           | 0.6491904   | 
-| + swear             | 0.6643082   | + swear             | 0.6525454   | 
+# Categorical Weak vs Strong 6B as Train  | 
+
+| Feature Category| Accuracy   | 
+| -------------   | --------   | 
+| swear           | 0.6230518  | 
+| auxverb         | 0.6530204  | 
+| differ          | 0.6504272  | 
+| function_word   | 0.6273043  | 
+| certain         | 0.6449661  | 
+| indefArt        | 0.6378415  | 
+| discrep         | 0.6215338  | 
+| questionmark    | 0.6493858  | 
+| defArt          | 0.6381083  | 
+| ipron           | 0.6380269  | 
+| prep            | 0.633597  | 
+| filler          | 0.6537819  | 
+| thirdPPron      | 0.627141  | 
+| period          | 0.6507705  | 
+| conj            | 0.6302752  | 
+| secondPPron     | 0.651714  | 
+| plurPPron       | 0.6467546  | 
+| nonflu          | 0.6631442  | 
+| exclamationmark | 0.6408332  | 
+| comma           | 0.6563003  | 
+| pronoun         | 0.6495453  | 
+| ppron           | 0.679451  | 
+| firstPPron      | 0.6760487  | 
+| tentat          | 0.6435626  | 
+| singPPron       | 0.6503636  | 
+
+
+
+# Unigram Stance vs None 3I as Train  
+| Feature Category| Accuracy   | 
+| -------------   | --------   | 
+| um              | 0.8454362  | 
+| hm      | 0.8272375  | 
+| sure      | 0.8430034  | 
+| yeah      | 0.8245083  | 
+| okay      | 0.822106  | 
+| yes      | 0.8482819  | 
+| maybe      | 0.8403699  | 
+| yep      | 0.8370092  | 
+| good      | 0.8379955  | 
+| here      | 0.8391289  | 
+| the      | 0.8249512  | 
+| with      | 0.8454046  | 
+| mm      | 0.8353484  | 
+| uh      | 0.8360656  | 
+| see      | 0.8274365  | 
+| that      | 0.8327673  | 
+| go      | 0.8338294  | 
+| small      | 0.8369354  | 
+| this      | 0.839385  | 
+| probably      | 0.8424649  | 
+| perfect      | 0.8263693  | 
+| weights      | 0.8234037  | 
+| would      | 0.8404358  | 
+| be      | 0.8329551  | 
+| bars      | 0.8429166  | 
+| books      | 0.8329934  | 
+| i      | 0.8183826  | 
+| or      | 0.8281563  | 
+| have      | 0.8238173  | 
+| could      | 0.836294  | 
+| box      | 0.8241006  | 
+| it      | 0.8274124  | 
+| of      | 0.8342878  | 
+| and      | 0.8298279  | 
+| by      | 0.825179  | 
+| knives      | 0.8333535  | 
+| to      | 0.831993  | 
+| bagels      | 0.8405402  | 
+| no      | 0.8263229  | 
+| did      | 0.8223915  | 
+| stuff      | 0.8409146  | 
+| sounds      | 0.8326796  | 
+| kind      | 0.8306432  | 
+| tweezers      | 0.8382263  | 
+| beets      | 0.842664  | 
+| matches      | 0.8367522  | 
+| a      | 0.8391608  | 
+| was      | 0.8405146  | 
+| pouches      | 0.8424666  | 
+| socks      | 0.8402883  | 
+| how      | 0.8337744  | 
+| are      | 0.8286799  | 
+| think      | 0.8248864  | 
+| supplies      | 0.8413969  | 
+| put      | 0.8364075  | 
+| chocolate      | 0.8337731  | 
+| chairs      | 0.8310811  | 
+| near      | 0.8320308  | 
+| bags      | 0.8251843  | 
+| can      | 0.8394707  | 
+| bout      | 0.8406688  | 
+| cable      | 0.8384331  | 
+| power      | 0.8290051  | 
+| deck      | 0.8347036  | 
+| sense      | 0.8386277  | 
+| na      | 0.8458276  | 
+| down      | 0.8422776  | 
+| nice      | 0.8318361  | 
+| toilet      | 0.837949  | 
+| works      | 0.8404756  | 
+| those      | 0.8294622  | 
+| backpacks      | 0.835516  | 
+| these      | 0.8252952  | 
+| food      | 0.8386626  | 
+| makes      | 0.8342569  | 
+| right      | 0.8382389  | 
+| on      | 0.8363353  | 
+| where      | 0.8340627  | 
+| absolutely      | 0.8371949  | 
+| either      | 0.8304764  | 
+| flags      | 0.8352754  | 
+| heaters      | 0.8334574  | 
+| oatmeal      | 0.8364033  | 
+| shoelaces      | 0.8319424  | 
+| true      | 0.8339727  | 
+| very      | 0.8251483  | 
+| peas      | 0.8346769  | 
+| more      | 0.8432977  | 
+| wetsuits      | 0.8384634  | 
+| them      | 0.827314  | 
+| over      | 0.8193507  | 
+| buckets      | 0.8257292  | 
+| together      | 0.834822  | 
+| like      | 0.821967  | 
+| above      | 0.8262463  | 
+| up      | 0.8360909  | 
+| too      | 0.8397482  | 
+| section      | 0.8279735  | 
+| alright      | 0.8358513  | 
+| but      | 0.8400251  | 
+| done      | 0.8353225  | 
