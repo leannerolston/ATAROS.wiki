@@ -24,7 +24,7 @@ Train on one task, test on the other.  Single training/test cycle.
 
 # Top Path 
 
-Greedy algorithm that finds the feature yielding the top accuracy, then the top 2, then top 3, and so on until the features are depleted.
+Greedy algorithm that finds the feature yielding the top accuracy, then the top 2, then top 3, and so on until the features are depleted.  Used 5-fold cross validation.  
 
 [[Top-Paths]] 
 
@@ -34,7 +34,7 @@ Done only to categorical features.
 
 # Feature Addition 
 
-Using feature ranking from CSVMs, features are added starting at top ranked, then top 2, etc. 
+Using feature ranking from CSVMs, features are added starting at top ranked, then top 2, etc. Used 5-fold cross validation every round.  
 
 ## Categorical 
 
