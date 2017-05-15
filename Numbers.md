@@ -30,7 +30,7 @@ Greedy algorithm that finds the feature yielding the top accuracy, then the top 
 
 Max accuracy found with the first couple of features.
 
-Done only to categorical features, otherwise, there would be 802! training rounds. 
+Done only to categorical features. 
 
 # Feature Addition 
 
@@ -39,5 +39,9 @@ Using feature ranking from CSVMs, features are added starting at top ranked, the
 ## Categorical 
 
 [[Feature-Addition-Categorical]] 
+
+## Unigram 
+
+Tracked only top 100 features.  
 
 [[Feature-Addition-Unigram]]
