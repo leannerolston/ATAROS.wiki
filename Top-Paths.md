@@ -1,5 +1,7 @@
 Greedy algorithm that chooses path through feature set by finding the remaining feature that yields top accuracy.
 
+Highest Accuracy is in bold.
+
 # Categorical Stance vs None 3I as train
 
 | Feature Category  | Accuracy   | 
