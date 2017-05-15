@@ -4,7 +4,7 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 
 | Feature Category  | Accuracy   | 
 | -------------     | --------   | 
-| conj              | 0.756945546912208
+| **conj**          | **0.756945546912208**
 | + discrep         | 0.753215312452716
 | + filler          | 0.734304595974767
 | + swear           | 0.736885471024444
@@ -36,7 +36,7 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 | Feature Category  | Accuracy            | 
 | -------------     | --------            | 
 | indefArt          | 0.755633596722271
-| + defArt          | 0.769872572815534
+| **+ defArt**      | **0.769872572815534**
 | + nonflu          | 0.751903269144648
 | + exclamationmark | 0.750921942224954
 | + filler          | 0.736368994989685
@@ -69,7 +69,7 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 | -------------     | --------            | 
 | questionmark      | 0.790380932113216
 | + indefArt        | 0.783222591362126
-| + swear           | 0.791504206854094
+| **+ swear**       | **0.791504206854094**
 | + thirdPPron      | 0.777022853613342
 | + nonflu          | 0.782121767460802
 | + filler          | 0.775744167337088
@@ -100,7 +100,7 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 | Feature Category  | Accuracy            | 
 | -------------     | --------            | 
 | nonflu            | 0.815175097276265
-| + function_word   | 0.816055974958571
+| **+ function_word**   | **0.816055974958571**
 | + swear           | 0.808900999091735
 | + filler          | 0.816151202749141
 | + thirdPPron      | 0.807846889952153
