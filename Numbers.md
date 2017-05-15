@@ -33,3 +33,11 @@ Max accuracy found with the first couple of features.
 Done only to categorical features, otherwise, there would be 802! training rounds. 
 
 # Feature Addition 
+
+Using feature ranking from CSVMs, features are added starting at top ranked, then top 2, etc. 
+
+## Categorical 
+
+[[Feature-Addition-Categorical]] 
+
+[[Feature-Addition-Unigram]]
