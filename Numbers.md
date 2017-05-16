@@ -60,7 +60,7 @@ Tracked only top 100 features.
 
 # Categorical 
 
-| Model             | Top 100   | Middle 100 | Bottom 100 | 
+| Model             | Top 10   | Middle 10 | Bottom 10 | 
 | -----             | -----     | --------   | --------   | 
 | Stance Vs None 3I | 0.6892346 | 0.7238968  | 0.7337237  | 
 | Stance vs None 6B | 0.6813795 | 0.673873   | 0.6830057  | 
