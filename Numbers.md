@@ -67,4 +67,191 @@ Tracked only top 100 features.
 | Weak vs Strong 3I | 0.7162162 | 0.7164763  | 0.7340619  | 
 | Weak vs Strong 6B | 0.5952426 | 0.6508655  | 0.5713453  | 
 
+# Individual Accuracies
+
+## Categorical Stance vs None, All data
+
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.7217956
+| defArt          | 0.7179472
+| questionmark    | 0.7288296
+| comma           | 0.7294291
+| exclamationmark | 0.7129687
+| period          | 0.7196307
+| ipron           | 0.5191168
+| ppron           | 0.5836098
+| firstPPron      | 0.7209776
+| secondPPron     | 0.7259995
+| thirdPPron      | 0.7205412
+| singPPron       | 0.7248752
+| plurPPron       | 0.7149929
+| pronoun         | 0.6540119
+| conj            | 0.7266031
+| function_word   | 0.7173168
+| prep            | 0.5359189
+| nonflu          | 0.7151475
+| filler          | 0.7233259
+| swear           | 0.7200365
+| tentat          | 0.7324589
+| differ          | 0.728399
+| discrep         | 0.7215042
+| certain         | 0.726175
+| auxverb         | 0.5743351
+
+
+## Categorical Stance vs None, 3I
+
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.7488648
+| defArt          | 0.7536837
+| questionmark    | 0.7448365
+| comma           | 0.7448916
+| exclamationmark | 0.744734
+| period          | 0.7418043
+| ipron           | 0.588826
+| ppron           | 0.5226155
+| firstPPron      | 0.744626
+| secondPPron     | 0.7424081
+| thirdPPron      | 0.7417776
+| singPPron       | 0.7535871
+| plurPPron       | 0.7500286
+| pronoun         | 0.6564549
+| conj            | 0.7359927
+| function_word   | 0.7287416
+| prep            | 0.5295633
+| nonflu          | 0.7508484
+| filler          | 0.7444995
+| swear           | 0.7543535
+| tentat          | 0.7465937
+| differ          | 0.7457774
+| discrep         | 0.7474239
+| certain         | 0.7506581
+| auxverb         | 0.5395376
+
+
+##  Categorical Stance vs None, 6B
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.6898374
+| defArt          | 0.7023499
+| questionmark    | 0.7274958
+| comma           | 0.588638
+| exclamationmark | 0.718746
+| period          | 0.6477273
+| ipron           | 0.5251142
+| ppron           | 0.625877
+| firstPPron      | 0.5090748
+| secondPPron     | 0.7191905
+| thirdPPron      | 0.6903119
+| singPPron       | 0.4952871
+| plurPPron       | 0.6433154
+| pronoun         | 0.6788607
+| conj            | 0.5533496
+| function_word   | 0.7216271
+| prep            | 0.5169307
+| nonflu          | 0.7065174
+| filler          | 0.7067128
+| swear           | 0.7179552
+| tentat          | 0.4473616
+| differ          | 0.6323314
+| discrep         | 0.5272968
+| certain         | 0.6916624
+| auxverb         | 0.6239521
+
+
+## Categorical Weak vs Strong, All
+
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.7072282
+| defArt          | 0.6863595
+| questionmark    | 0.7054196
+| comma           | 0.5881982
+| exclamationmark | 0.7012863
+| period          | 0.6972534
+| ipron           | 0.6592987
+| ppron           | 0.6145455
+| firstPPron      | 0.6454404
+| secondPPron     | 0.7027428
+| thirdPPron      | 0.7026827
+| singPPron       | 0.6705683
+| plurPPron       | 0.6820402
+| pronoun         | 0.5519448
+| conj            | 0.668752
+| function_word   | 0.4835779
+| prep            | 0.6314043
+| nonflu          | 0.6189892
+| filler          | 0.7108608
+| swear           | 0.7099101
+| tentat          | 0.6552207
+| differ          | 0.7105305
+| discrep         | 0.6978476
+| certain         | 0.6795088
+| auxverb         | 0.6416473
+
+
+
+## Categorical Weak vs Strong, 3I
+
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.7672565
+| defArt          | 0.7203688
+| questionmark    | 0.7946488
+| comma           | 0.7698759
+| exclamationmark | 0.7888852
+| period          | 0.7592803
+| ipron           | 0.6786048
+| ppron           | 0.7056709
+| firstPPron      | 0.7001623
+| secondPPron     | 0.7842656
+| thirdPPron      | 0.7424893
+| singPPron       | 0.7111514
+| plurPPron       | 0.7326651
+| pronoun         | 0.7224622
+| conj            | 0.704104
+| function_word   | 0.7954694
+| prep            | 0.7804395
+| nonflu          | 0.7806028
+| filler          | 0.7854666
+| swear           | 0.775935
+| tentat          | 0.7989648
+| differ          | 0.7422987
+| discrep         | 0.7378366
+| certain         | 0.756249
+| auxverb         | 0.6519472
+
+
+## Categorical Weak vs Strong, 6B
+
+| Feature         | Accuracy  | 
+| -------         | -------   | 
+| indefArt        | 0.3972842
+| defArt          | 0.4504786
+| questionmark    | 0.3862146
+| comma           | 0.6116063
+| exclamationmark | 0.3672294
+| period          | 0.3793935
+| ipron           | 0.6321282
+| ppron           | 0.5889034
+| firstPPron      | 0.5447038
+| secondPPron     | 0.4389729
+| thirdPPron      | 0.381986
+| singPPron       | 0.6080067
+| plurPPron       | 0.3741888
+| pronoun         | 0.5868459
+| conj            | 0.6304265
+| function_word   | 0.5965583
+| prep            | 0.6507405
+| nonflu          | 0.6096856
+| filler          | 0.4453675
+| swear           | 0.3946028
+| tentat          | 0.4757212
+| differ          | 0.6426285
+| discrep         | 0.5184037
+| certain         | 0.3906514
+| auxverb         | 0.6287381
+
 
