@@ -71,6 +71,8 @@ Tracked only top 100 features.
 
 ## Categorical Stance vs None, All data
 
+Baseline:  11273/15501 = 0.7272434
+
 | Feature         | Accuracy  | 
 | -------         | -------   | 
 | indefArt        | 0.7217956
@@ -102,6 +104,8 @@ Tracked only top 100 features.
 
 ## Categorical Stance vs None, 3I
 
+Baseline: 6015 / (2052 + 6015) = 0.7456303
+
 | Feature         | Accuracy  | 
 | -------         | -------   | 
 | indefArt        | 0.7488648
@@ -132,6 +136,9 @@ Tracked only top 100 features.
 
 
 ##  Categorical Stance vs None, 6B
+
+Baseline: 5278 / (2176 + 5258) = 0.7099812 
+
 | Feature         | Accuracy  | 
 | -------         | -------   | 
 | indefArt        | 0.6898374
@@ -162,6 +169,8 @@ Tracked only top 100 features.
 
 
 ## Categorical Weak vs Strong, All
+
+Baseline: 7226 / (7926 + 3347) = 0.6410006 
 
 | Feature         | Accuracy  | 
 | -------         | -------   | 
@@ -195,6 +204,8 @@ Tracked only top 100 features.
 
 ## Categorical Weak vs Strong, 3I
 
+Baseline: 4676 / (4676 + 1339) = 0.7773899 
+
 | Feature         | Accuracy  | 
 | -------         | -------   | 
 | indefArt        | 0.7672565
@@ -226,6 +237,9 @@ Tracked only top 100 features.
 
 ## Categorical Weak vs Strong, 6B
 
+Baseline: 3250 / (3250 + 2008) = 0.6181057
+
+
 | Feature         | Accuracy  | 
 | -------         | -------   | 
 | indefArt        | 0.3972842
@@ -253,5 +267,4 @@ Tracked only top 100 features.
 | discrep         | 0.5184037
 | certain         | 0.3906514
 | auxverb         | 0.6287381
-
 
