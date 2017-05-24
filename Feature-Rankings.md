@@ -173,3 +173,62 @@
 | questionmark| 0.004550838 | filler       | 0            | questionmark | 0
 | period      | 0           | swear        | 0            | period       | 0
 | filler      | 0           | certain      | 0            | filler       | 0
+
+
+# Random Forest Interest 
+
+| Feature      | SVN_All     | Feature      | SVN_3I     | Feature    | SVN_6B   | 
+| ---------    | ---------   | -------      | --------   | -------    | -------- | 
+| nonflu       | 60.192668   | discrep      | 57.734832  | nonflu     | 52.703623| 
+| questionmark | 53.159717   | nonflu       | 52.744871  | period     | 47.25912
+| discrep      | 52.14728    | prep         | 52.647805  | auxverb    | 38.271937
+| tentat       | 50.648445   | tentat       | 49.945744  | conj       | 37.857986
+| prep         | 44.848227   | questionmark | 46.712974  | tentat     | 37.578331
+| period       | 43.751866   | ipron        | 38.79473   | function_word| 36.026768
+| function_word| 41.866118  | auxverb      | 37.116389   | discrep    | 33.551713
+| auxverb      | 41.826974   | function_word| 35.502461  | questionmark| 30.346717
+| differ       | 37.721382   | pronoun      | 34.307896  | differ     | 28.660329
+| conj         | 34.907598   | period       | 34.158794  | pronoun    | 28.436408
+| certain      | 34.583274   | comma        | 33.62594   | prep       | 28.123609
+| comma        | 32.324854   | conj         | 31.759931  | certain    | 24.898745
+| pronoun      | 32.047851   | differ       | 31.495452  | firstPPron | 24.482059
+| ipron        | 28.454151   | certain      | 29.511888  | comma      | 23.940712
+| exclamationmark| 27.485283| defArt       | 23.840706  | ppron      | 19.396758
+| defArt       | 26.320995   | exclamationmark| 23.683812| singPPron | 19.128555
+| firstPPron   | 25.137043   | singPPron    | 19.298158  | exclamationmark| 17.008591
+| singPPron    | 21.236334   | ppron        | 17.857558  | defArt     | 15.054107
+| plurPPron    | 20.277276   | firstPPron   | 17.212163  | ipron      | 14.843221
+| ppron        | 18.610208   | secondPPron  | 13.01807   | plurPPron  | 11.663448
+| secondPPron  | 15.593245   | plurPPron    | 7.936849   | secondPPron| 9.323684
+| swear        | 13.627376   | swear        | 7.780421   | swear      | 6.806516
+| thirdPPron   | 10.898656   | thirdPPron   | 6.355839   | thirdPPron | 4.678972
+| filler       | 5.876486    | indefArt     | 5.194691   | filler     | 1.132944
+| indefArt     | 5.62418     | filler       | 2.745269   | indefArt   | -1.063887
+
+| Feature      | WVS_All     | Feature     | WVS_3I       | Feature    | WVS_6B      | 
+| --------     | ---         | ---------   | ---------    | ---------  | -------     |  
+| differ       | 56.91899    | exclamationmark| 49.643137 | exclamationmark| 31.653618| 
+| exclamationmark| 52.70667  | differ      | 36.195648    | swear      | 30.093247
+| auxverb      | 47.88391    | period      | 31.576329    | function_word| 27.817044 | 
+| questionmark | 46.80241    | questionmark| 28.841213    | differ     | 27.13685
+| conj         | 46.35978    | auxverb     | 26.833442    | auxverb    | 25.409201
+| period       | 41.22437    | conj        | 25.616496    | discrep    | 25.03827
+| swear        | 35.50159    | nonflu      | 20.420129    | indefArt   | 24.96041
+| ipron        | 33.2327     | singPPron   | 18.247278    | conj       | 24.029111
+| certain      | 31.31993    | prep        | 16.782443    | prep       | 22.632814
+| firstPPron   | 31.27781    | comma       | 16.334813    | questionmark| 22.484101
+| discrep      | 30.84682    | certain     | 15.421856    | firstPPron | 22.286244
+| defArt       | 30.44346    | defArt      | 15.231212    | singPPron  | 22.155917
+| prep         | 28.98186    | ipron       | 15.146422    | ipron      | 20.294947
+| nonflu       | 28.23909    | firstPPron  | 14.864011    | certain    | 20.245541
+| singPPron    | 27.38044    | indefArt    | 12.146465    | secondPPron| 19.597732
+| secondPPron  | 24.59941    | ppron       | 10.469831    | defArt     | 18.710628
+| comma        | 21.91896    | discrep     | 10.38334     | tentat     | 18.674686
+| plurPPron    | 19.71765    | plurPPron   | 10.137474    | period     | 17.534145
+| indefArt     | 16.97702    | swear       | 7.393581     | nonflu     | 16.898924
+| function_word| 16.43656    | pronoun     | 7.387795     | plurPPron  | 12.551246
+| ppron        | 15.88506    | function_word| 6.815631    | ppron      | 11.121109
+| filler       | 14.18729    | tentat      | 5.908708     | comma      | 10.639549
+| thirdPPron   | 12.70389    | secondPPron | 5.252993     | pronoun    | 10.063253
+| pronoun      | 12.0428     | thirdPPron  | 4.812164     | thirdPPron | 8.507341
+| tentat       | 11.20603    | filler      | -1.552643    | filler     | 6.789964
