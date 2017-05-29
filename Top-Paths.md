@@ -3,6 +3,7 @@ Greedy algorithm that chooses path through feature set by finding the remaining 
 Highest Accuracy is in bold.
 
 # Categorical Stance vs None 3I as train
+6B baseline: 0.7099812
 
 | Feature Category  | Accuracy   | 
 | -------------     | --------   | 
@@ -34,6 +35,7 @@ Highest Accuracy is in bold.
 
 
 # Categorical Stance vs None 6B as train
+3I Baseline: 0.7456303
 
 | Feature Category  | Accuracy            | 
 | -------------     | --------            | 
@@ -66,6 +68,7 @@ Highest Accuracy is in bold.
 
 
 # Categorical Weak vs Strong 3I as train
+6B baseline: 0.6181057
 
 | Feature Category  | Accuracy            | 
 | -------------     | --------            | 
@@ -98,6 +101,7 @@ Highest Accuracy is in bold.
 
 
 # Categorical Weak vs Strong 6B as train
+3I Baseline: 0.7773899
 
 | Feature Category  | Accuracy            | 
 | -------------     | --------            | 
