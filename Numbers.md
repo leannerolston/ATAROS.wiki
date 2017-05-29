@@ -4,7 +4,7 @@ Train on one task, test on the other.  Single training/test cycle.
 
 ## Categorical
 
-| Experiment      | Train   | Test | Accuracy  | Baseline  |  
+| Experiment      | Train   | Test | Accuracy  | 1-Baseline|  
 | -------         | ------  | ---- | -----     | -----     |  
 | Stance vs None  | 3I      | 6B   | 0.7032553 | 0.7099812 | 6B
 | Stance vs None  | 6B      | 3I   | 0.6935664 | 0.7456303 | 3I
@@ -13,7 +13,7 @@ Train on one task, test on the other.  Single training/test cycle.
 
 ## Unigram 
 
-| Experiment      | Train   | Test | Accuracy  | Baseline  |
+| Experiment      | Train   | Test | Accuracy  | 1-Baseline|
 | -------         | ------  | ---- | -----     | ------    | 
 | Stance vs None  | 3I      | 6B   | 0.701103  | 0.7099812 |
 | Stance vs None  | 6B      | 3I   | 0.6443535 | 0.7456303 |
