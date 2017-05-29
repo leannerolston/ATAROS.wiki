@@ -2,24 +2,23 @@
 
 Train on one task, test on the other.  Single training/test cycle.  
 
-
 ## Categorical
 
-| Experiment      | Train   | Test | Accuracy  |
-| -------         | ------  | ---- | -----     |
-| Stance vs None  | 3I      | 6B   | 0.7032553 |
-| Stance vs None  | 6B      | 3I   | 0.6935664 |
-| Weak vs Strong  | 3I      | 6B   | 0.6787752 | 
-| Weak vs Strong  | 6B      | 3I   | 0.6029925 | 
+| Experiment      | Train   | Test | Accuracy  | Baseline  |  
+| -------         | ------  | ---- | -----     | -----     |  
+| Stance vs None  | 3I      | 6B   | 0.7032553 | 0.7099812 | 6B
+| Stance vs None  | 6B      | 3I   | 0.6935664 | 0.7456303 | 3I
+| Weak vs Strong  | 3I      | 6B   | 0.6787752 | 0.6181057 | 6B
+| Weak vs Strong  | 6B      | 3I   | 0.6029925 | 0.7773899 | 3I
 
 ## Unigram 
 
-| Experiment      | Train   | Test | Accuracy  |
-| -------         | ------  | ---- | -----     |
-| Stance vs None  | 3I      | 6B   | 0.701103  |
-| Stance vs None  | 6B      | 3I   | 0.6443535 |
-| Weak vs Strong  | 3I      | 6B   | 0.6572841 | 
-| Weak vs Strong  | 6B      | 3I   | 0.6751455 | 
+| Experiment      | Train   | Test | Accuracy  | Baseline  |
+| -------         | ------  | ---- | -----     | ------    | 
+| Stance vs None  | 3I      | 6B   | 0.701103  | 0.7099812 |
+| Stance vs None  | 6B      | 3I   | 0.6443535 | 0.7456303 |
+| Weak vs Strong  | 3I      | 6B   | 0.6572841 | 0.6181057 | 
+| Weak vs Strong  | 6B      | 3I   | 0.6751455 | 0.7773899 | 
 
 
 # Top Path 
@@ -32,45 +31,10 @@ Max accuracy found with the first couple of features.
 
 Done only to categorical features. 
 
-# Feature Addition 
-
-Using feature ranking from CSVMs, features are added starting at top ranked, then top 2, etc. Used 5-fold cross validation every round.  
-
-## Categorical 
-
-[[Feature-Addition-Categorical]] 
-
-## Unigram 
-
-Tracked only top 100 features.  
-
-[[Feature-Addition-Unigram]]
-
-
-
-### Validation of Ranking:
-# Unigram 
-
-| Model             | Top 100   | Middle 100 | Bottom 100 | 
-| -----             | -----     | --------   | --------   | 
-| Stance Vs None 3I | 0.8170504 | 0.7452375  | 0.7384075  | 
-| Stance vs None 6B | 0.7659246 | 0.5198379  | 0.693223   | 
-| Weak vs Strong 3I | 0.7435435 | 0.7261011  | 0.8034443  | 
-| Weak vs Strong 6B | 0.6120446 | 0.4689221  | 0.3623639  | 
-
-# Categorical 
-
-| Model             | Top 10   | Middle 10 | Bottom 10 | 
-| -----             | -----     | --------   | --------   | 
-| Stance Vs None 3I | 0.6892346 | 0.7238968  | 0.7337237  | 
-| Stance vs None 6B | 0.6813795 | 0.673873   | 0.6830057  | 
-| Weak vs Strong 3I | 0.7162162 | 0.7164763  | 0.7340619  | 
-| Weak vs Strong 6B | 0.5952426 | 0.6508655  | 0.5713453  | 
 
 # Individual Accuracies
 
 ## Categorical Stance vs None, All data
-
 Baseline:  11273/15501 = 0.7272434
 
 | Feature         | Accuracy  | 
@@ -103,7 +67,6 @@ Baseline:  11273/15501 = 0.7272434
 
 
 ## Categorical Stance vs None, 3I
-
 Baseline: 6015 / (2052 + 6015) = 0.7456303
 
 | Feature         | Accuracy  | 
@@ -136,7 +99,6 @@ Baseline: 6015 / (2052 + 6015) = 0.7456303
 
 
 ##  Categorical Stance vs None, 6B
-
 Baseline: 5278 / (2176 + 5258) = 0.7099812 
 
 | Feature         | Accuracy  | 
@@ -169,7 +131,6 @@ Baseline: 5278 / (2176 + 5258) = 0.7099812
 
 
 ## Categorical Weak vs Strong, All
-
 Baseline: 7226 / (7926 + 3347) = 0.6410006 
 
 | Feature         | Accuracy  | 
@@ -203,7 +164,6 @@ Baseline: 7226 / (7926 + 3347) = 0.6410006
 
 
 ## Categorical Weak vs Strong, 3I
-
 Baseline: 4676 / (4676 + 1339) = 0.7773899 
 
 | Feature         | Accuracy  | 
@@ -236,9 +196,7 @@ Baseline: 4676 / (4676 + 1339) = 0.7773899
 
 
 ## Categorical Weak vs Strong, 6B
-
 Baseline: 3250 / (3250 + 2008) = 0.6181057
-
 
 | Feature         | Accuracy  | 
 | -------         | -------   | 
@@ -267,4 +225,3 @@ Baseline: 3250 / (3250 + 2008) = 0.6181057
 | discrep         | 0.5184037
 | certain         | 0.3906514
 | auxverb         | 0.6287381
-
