@@ -26,7 +26,20 @@ Use 5-fold cross validation to select subset of majority class. Remove weights.
 
 ## Categorical
 
-| Experiment      | Train   | Test | Accuracy  | 1-Baseline|
+| Experiment      | Train   | Test | Accuracy  | Data size | 
 | -------         | ------  | ---- | -----     | ------    | 
-| Stance vs None  | 3I      | 6B   | 0.7537888 | 0.7099812 | 
-| Stance vs None  | 
+| Stance vs None  | 3I      | 6B   | 0.6891041 | 2052 * 2  | 
+| Stance vs None  | 6B      | 3I   | 0.661138  | 2176 * 2  | 
+| Weak vs Strong  | 3I      | 6B   | 0.657132  | 1339 * 2  | 
+| Weak vs Strong  | 6B      | 3I   | 0.6673982 | 2008 * 2  | 
+
+## Unigram
+
+| Experiment      | Train   | Test | Accuracy  | Data size | 
+| -------         | ------  | ---- | -----     | ------    | 
+| Stance vs None  | 3I      | 6B   | 0.563223  | 2052 * 2  | 
+| Stance vs None  | 6B      | 3I   | 0.4843188 | 2176 * 2  | 
+| Weak vs Strong  | 3I      | 6B   | 0.6674781 | 1339 * 2  | 
+| Weak vs Strong  | 6B      | 3I   | 0.7298088 | 2008 * 2  | 
+
+
