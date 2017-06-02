@@ -20,5 +20,13 @@ Train on one task, test on the other.  Single training/test cycle.
 | Weak vs Strong  | 3I      | 6B   | 0.6572841 | 0.6181057 | 
 | Weak vs Strong  | 6B      | 3I   | 0.6751455 | 0.7773899 | 
 
+# Sample majority class down to match size of minority class.
 
+Use 5-fold cross validation to select subset of majority class. Remove weights.
 
+## Categorical
+
+| Experiment      | Train   | Test | Accuracy  | 1-Baseline|
+| -------         | ------  | ---- | -----     | ------    | 
+| Stance vs None  | 3I      | 6B   | 0.7537888 | 0.7099812 | 
+| Stance vs None  | 
