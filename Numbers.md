@@ -9,11 +9,11 @@
 | Unigram SVN     | 6B        | 0.7459283 | 
 | Unigram SVN     | Combined  | 0.7605863 | 
 | Categorical WVS | 3I        | 0.4938133 | 0.6681665 (2)
-| Categorical WVS | 6B        | 0.6569179 | 0.6681665
-| Categorical WVS | Combined  | 0.6141732 | 0.6681665
-| Unigram WVS     | 3I        | 0.5016873 | 0.6681665 (2) 
-| Unigram WVS     | 6B        | 0.6614173 | 0.6681665 
-| Unigram WVS     | Combined  | 0.6175478 | 0.6681665 
+| Categorical WVS | 6B        | 0.6569179 | 
+| Categorical WVS | Combined  | 0.6141732 | 
+| Unigram WVS     | 3I        | 0.5016873 |  
+| Unigram WVS     | 6B        | 0.6614173 |  
+| Unigram WVS     | Combined  | 0.6175478 |  
 
 ## FCIC Baselines:
 
