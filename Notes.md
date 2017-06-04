@@ -1,17 +1,7 @@
-- unigram baseline 
+Correlations: 
 
-# feature addition/removal to threshold 
-- Order the features based on absolute value of the score. 
-- Back off one feature at a time.
-- Try using 1 feature at a time, too.  
+Auxverb + pronouns: highly correlated for all: 0.75 - 0.85 for all categorical.  Remnant of task?
+Nonflu + Comma: 0.60 - 0.65. 
 
+How to map these correlations to task?
 
-
-
-
-Emergent dominance echoing 
-
-- finely broken down 
-
-
-FCIC labelled data for stance.  /Projects/ATAROS 
