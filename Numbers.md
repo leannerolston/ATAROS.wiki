@@ -1,3 +1,33 @@
+# Testing on FCIC
+
+Baselines:
+ 
+      > table(fcic_categorical_stance_vs_none$stance)
+         0   1
+       339 889
+       > 889 / (889 + 339)
+       [1] 0.7239414
+
+       > table(fcic_categorical_weak_vs_strong$stance)
+         1   2
+       295 594
+       > 594 / (295 + 594)
+       [1] 0.6681665
+
+
+| Experiment      | Train Set | Accuracy  | Max-class Baseline | 
+| -----------     | -------   | -------   | -------            |
+| Categorical SVN | 3I        | 0.779316  | 0.7239414 (1)      | 
+| Categorical SVN | 6B        | 0.7589577 | 0.7239414          | 
+| Categorical SVN | Combined  | 0.7801303 | 0.7239414          |  
+| Categorical WVS | 3I        | 0.4938133 | 0.6681665 (2)
+| Categorical WVS | 6B        | 0.6569179 | 0.6681665
+| Categorical WVS | Combined  | 0.6141732 | 0.6681665
+| Unigram SVN     | 3I        | 0.7223127 | 0.7239414 (1)   
+| Unigram SVN     | 6B        | 0.7459283 | 0.7239414 
+| Unigram SVN     | Combined  | 
+
+
 # Entire Feature Set 
 
 Train on one task, test on the other.  Single training/test cycle.  
@@ -41,5 +71,4 @@ Use 5-fold cross validation to select subset of majority class. Remove weights.
 | Stance vs None  | 6B      | 3I   | 0.4843188 | 2176 * 2  | 
 | Weak vs Strong  | 3I      | 6B   | 0.6674781 | 1339 * 2  | 
 | Weak vs Strong  | 6B      | 3I   | 0.7298088 | 2008 * 2  | 
-
 
