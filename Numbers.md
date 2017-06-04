@@ -1,20 +1,5 @@
 # Testing on FCIC
 
-Baselines:
- 
-      > table(fcic_categorical_stance_vs_none$stance)
-         0   1
-       339 889
-       > 889 / (889 + 339)
-       [1] 0.7239414
-
-       > table(fcic_categorical_weak_vs_strong$stance)
-         1   2
-       295 594
-       > 594 / (295 + 594)
-       [1] 0.6681665
-
-
 | Experiment      | Train Set | Accuracy  | Max-class Baseline | 
 | -----------     | -------   | -------   | -------            |
 | Categorical SVN | 3I        | 0.779316  | 0.7239414 (1)      | 
@@ -30,8 +15,24 @@ Baselines:
 | Unigram WVS     | 6B        | 0.6614173 | 0.6681665 
 | Unigram WVS     | Combined  | 0.6175478 | 0.6681665 
 
+## FCIC Baselines:
 
-# Entire Feature Set 
+Baselines:
+ 
+      > table(fcic_categorical_stance_vs_none$stance)
+         0   1
+       339 889
+       > 889 / (889 + 339)
+       [1] 0.7239414
+
+       > table(fcic_categorical_weak_vs_strong$stance)
+         1   2
+       295 594
+       > 594 / (295 + 594)
+       [1] 0.6681665
+
+
+# Training / Test on ATAROS  
 
 Train on one task, test on the other.  Single training/test cycle.  
 
