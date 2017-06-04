@@ -25,7 +25,10 @@ Baselines:
 | Categorical WVS | Combined  | 0.6141732 | 0.6681665
 | Unigram SVN     | 3I        | 0.7223127 | 0.7239414 (1)   
 | Unigram SVN     | 6B        | 0.7459283 | 0.7239414 
-| Unigram SVN     | Combined  | 
+| Unigram SVN     | Combined  | 0.7605863 | 0.7239414 
+| Unigram WVS     | 3I        | 0.5016873 | 0.6681665 (2) 
+| Unigram WVS     | 6B        | 0.6614173 | 0.6681665 
+| Unigram WVS     | Combined  | 0.6175478 | 0.6681665 
 
 
 # Entire Feature Set 
@@ -71,4 +74,3 @@ Use 5-fold cross validation to select subset of majority class. Remove weights.
 | Stance vs None  | 6B      | 3I   | 0.4843188 | 2176 * 2  | 
 | Weak vs Strong  | 3I      | 6B   | 0.6674781 | 1339 * 2  | 
 | Weak vs Strong  | 6B      | 3I   | 0.7298088 | 2008 * 2  | 
-
