@@ -3,11 +3,11 @@
 | Experiment      | Train Set | Accuracy  | Max-class Baseline | 
 | -----------     | -------   | -------   | -------            |
 | Categorical SVN | 3I        | 0.779316  | 0.7239414 (1)      | 
-| Categorical SVN | 6B        | 0.7589577 | 0.7239414          | 
-| Categorical SVN | Combined  | 0.7801303 | 0.7239414          |  
-| Unigram SVN     | 3I        | 0.7223127 | 0.7239414 (1)   
-| Unigram SVN     | 6B        | 0.7459283 | 0.7239414 
-| Unigram SVN     | Combined  | 0.7605863 | 0.7239414 
+| Categorical SVN | 6B        | 0.7589577 |       
+| Categorical SVN | Combined  | 0.7801303 |           
+| Unigram SVN     | 3I        | 0.7223127 |  
+| Unigram SVN     | 6B        | 0.7459283 | 
+| Unigram SVN     | Combined  | 0.7605863 | 
 | Categorical WVS | 3I        | 0.4938133 | 0.6681665 (2)
 | Categorical WVS | 6B        | 0.6569179 | 0.6681665
 | Categorical WVS | Combined  | 0.6141732 | 0.6681665
