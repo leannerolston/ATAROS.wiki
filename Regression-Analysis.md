@@ -10,4 +10,4 @@ In a narrower sense, regression may refer specifically to the estimation of cont
 | Uni  | 1     | 2.107  | -0.058 | 0.9971499065844568| 0.990543452505379| 0.2762045847698933 
 | Uni  | 2     | 2.085  | -0.058 | 1.3302901642949123| 1.25756430739856| 0.4063016680167749
 
-![](https://drive.google.com/a/uw.edu/file/d/0B0LomKutXOSpU2x2VWs5aUxXaDg/view?usp=sharing)
+![](https://github.com/leannerolston/ATAROS/blob/master/data/SVR.png)
