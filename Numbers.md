@@ -38,21 +38,21 @@ Train on one task, test on the other.  Single training/test cycle.
 
 ## Categorical
 
-| Experiment      | Train   | Test | Accuracy  | 1-Baseline|  
-| -------         | ------  | ---- | -----     | -----     |  
-| Stance vs None  | 3I      | 6B   | 0.712806  | 0.7099812 | 6B
-| Stance vs None  | 6B      | 3I   | 0.6865006 | 0.7456303 | 3I
-| Weak vs Strong  | 3I      | 6B   | 0.6835299 | 0.6181057 | 6B
-| Weak vs Strong  | 6B      | 3I   | 0.5996675 | 0.7773899 | 3I
+| Experiment      | Train   | Test | Accuracy  | 1-Baseline| -Duplicates | 1-Baseline |  
+| -------         | ------  | ---- | -----     | -----     |  ------     | ------     | 
+| Stance vs None  | 3I      | 6B   | 0.712806  | 0.7099812 | 0.7863765   | 0.779754   | 
+| Stance vs None  | 6B      | 3I   | 0.6865006 | 0.7456303 | 0.7603404   | 0.8097021  | 
+| Weak vs Strong  | 3I      | 6B   | 0.6835299 | 0.6181057 | 0.6229071   | 0.535307   | 
+| Weak vs Strong  | 6B      | 3I   | 0.5996675 | 0.7773899 | 0.5158713   | 0.7351272  | 
 
 ## Unigram 
 
-| Experiment      | Train   | Test | Accuracy  | 1-Baseline|
-| -------         | ------  | ---- | -----     | ------    | 
-| Stance vs None  | 3I      | 6B   | 0.701103  | 0.7099812 |
-| Stance vs None  | 6B      | 3I   | 0.6443535 | 0.7456303 |
-| Weak vs Strong  | 3I      | 6B   | 0.6572841 | 0.6181057 | 
-| Weak vs Strong  | 6B      | 3I   | 0.6751455 | 0.7773899 | 
+| Experiment      | Train   | Test | Accuracy  | 1-Baseline| -Duplicates | 1-Baseline  | 
+| -------         | ------  | ---- | -----     | ------    | ---------   | ------      | 
+| Stance vs None  | 3I      | 6B   | 0.701103  | 0.7099812 | 0.779754    | 0.779754    | 
+| Stance vs None  | 6B      | 3I   | 0.6443535 | 0.7456303 | 0.8097021   | 0.8097021   | 
+| Weak vs Strong  | 3I      | 6B   | 0.6572841 | 0.6181057 | 0.5857802   | 0.535307    | 
+| Weak vs Strong  | 6B      | 3I   | 0.6751455 | 0.7773899 | 0.2648728   | 0.7351272   | 
 
 # Sample majority class down to match size of minority class.
 
