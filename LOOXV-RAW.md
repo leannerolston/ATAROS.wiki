@@ -19,33 +19,35 @@ Prop Uni Acc: 0.4952871
 
 # FCIC SVN 
 
-| Speaker   | Bin-Cat | Bin-Uni | Prop-Cat  | Spurts |
-| -------   | ------  | ------- | --------  | -----  |  
-| Blankfein | 825     | 805     | 818       | 1106   |  
-| Coburn    | 104     | 106     | 109       | 147    | 
-| Kaufman   | 279     | 231     | 279       | 296    |
-| Levin     | 243     | 239     | 238       | 286    | 
-| McCain    | 88      | 87      | 86        | 117    | 
-| McCaskill | 223     | 219     | 220       | 265    | 
-| Pryor     | 59      | 45      | 58        | 117    | 
+| Speaker   | Bin-Cat | Bin-Uni | Prop-Cat  | Prop-Uni  | Spurts |
+| -------   | ------  | ------- | --------  | -------   | -----  |  
+| Blankfein | 825     | 805     | 818       | 807       | 1106   |  
+| Coburn    | 104     | 106     | 109       | 93        | 147    | 
+| Kaufman   | 279     | 231     | 279       | 231       |  296    |
+| Levin     | 243     | 239     | 238       | 242       | 286    | 
+| McCain    | 88      | 87      | 86        | 80        | 117    | 
+| McCaskill | 223     | 219     | 220       | 217       | 265    | 
+| Pryor     | 59      | 45      | 58        | 39        | 117    | 
 
 Cat Acc: 0.7802057
 Uni Acc: 0.7420737 
 Prop Cat Acc: 0.7746358 
+Prop Uni Acc: 0.7322194
 
 
 # FCIC Categorical WVS 
 
-| Speaker   | Bin-Cat | Bin-Uni | Prop-Cat  | Spurts |
-| -------   | ------  | ------- | ------    | -----  |  
-| Blankfein | 429     | 428     | 428       | 789    |  
-| Coburn    | 66      | 66      | 66        | 93     | 
-| Kaufman   | 166     | 177     | 177       | 231    |
-| Levin     | 173     | 184     | 184       | 234    | 
-| McCain    | 12      | 10      | 10        | 80     | 
-| McCaskill | 145     | 157     | 157       | 212    | 
-| Pryor     | 1       | 0       | 0         | 39     | 
+| Speaker   | Bin-Cat | Bin-Uni | Prop-Cat  | Prop-Uni  | Spurts |
+| -------   | ------  | ------- | ------    | -------   | -----  |  
+| Blankfein | 429     | 428     | 428       | 428       | 789    |  
+| Coburn    | 66      | 66      | 66        | 66        | 93     | 
+| Kaufman   | 166     | 177     | 177       | 117       | 231    |
+| Levin     | 173     | 184     | 184       | 184       | 234    | 
+| McCain    | 12      | 10      | 10        | 10        | 80     | 
+| McCaskill | 145     | 157     | 157       | 157       | 212    | 
+| Pryor     | 1       | 0       | 0         | 0         | 39     | 
 
 Bin Cat Acc: 0.59118
 Bin Uni Acc: 0.6090584 
 Prop Cat Acc: 0.6090584
+Prop Uni Acc: 0.6090584
