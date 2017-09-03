@@ -1,3 +1,5 @@
+# No significance at all @ p < 0.05 
+
 Variable | p-score 
 ----     | ------ 
 EvalLex_num_wd | 1
