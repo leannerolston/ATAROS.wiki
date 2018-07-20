@@ -1,3 +1,5 @@
+Unique words overlap with each lexicon. 
+
 # ATAROS
 
 ```
