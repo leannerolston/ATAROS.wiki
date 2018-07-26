@@ -3,19 +3,27 @@ Unique words overlap with each lexicon.
 # ATAROS
 
 ```
-ATAROS: 3365
-SWN: 1391
-NORMS: 1544
+ATAROS: 3529
+SWN: 1466
+NORMS: 1676
 EvalLex: 33
-NRC: 385
+NRC: 407
+SubClues: 620
+argLex: 37
+opLex: 411
+EWN: 654
 ```
 
 # FCIC
 
 ```
-FCIC: 2167
-SWN: 1055
-NORMS: 1011
+FCIC: 2254
+SWN: 1098
+NORMS: 1086
 EvalLex: 14
-NRC: 217
+NRC: 227
+SubClues: 509
+argLex: 31
+opLex: 285
+EWN: 453
 ```
