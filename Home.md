@@ -1,3 +1,1 @@
-[[ATAROS vs. FCIC]]
-
-[[CORPUS / LEXICON OVERLAP]]
+[[Dialogical Stance Tendencies]]
