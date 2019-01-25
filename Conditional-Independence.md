@@ -1,6 +1,6 @@
 # ATAROS 
 
-Speaker| Partner| Task | Indep | C(utt)| C(H) | (CH\|H)| P(H)               | P(H|h)
+Speaker| Partner| Task | Indep | C(utt)| C(H) | (CH\|H)| P(H)               | P(H\|h)
 ---    | ---    | ---  | ---   | ----  | ---  | ----   | ---                | --- 
 NWM068 | NWF113 | 3I   | False | 139   | 30   | 4      | 0.2158273381294964 | 0.3333333333333333
 NWF113 | NWM068 | 3I   | False | 139   | 12   | 4      | 0.08633093525179857| 0.13333333333333333
